@@ -1,0 +1,199 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:backgroundTint="#62A90E"
+    android:orientation="vertical"
+    tools:context=".MainActivity">
+
+    <TextView
+        android:id="@+id/txtTitle"
+        android:layout_width="match_parent"
+        android:layout_height="115dp"
+        android:background="#3F51B5"
+        android:gravity="center"
+        android:text="My Story App"
+        android:textColor="#070707"
+        android:textSize="40sp" />
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical">
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#8FE62B"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="12dp"
+                app:cardUseCompatPadding="true"
+                app:contentPadding="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#77D00E"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/imgTitle"
+                        android:layout_width="match_parent"
+                        android:layout_height="150dp"
+                        app:srcCompat="@drawable/img" />
+
+                    <TextView
+                        android:id="@+id/txtStory1"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="#7AD70B"
+                        android:gravity="center"
+                        android:text="The Boy Who Cried wolf"
+                        android:textColor="#0F0E0E"
+                        android:textSize="25sp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#8FE62B"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="12dp"
+                app:cardUseCompatPadding="true"
+                app:contentPadding="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#77D00E"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/btnStory2"
+                        android:layout_width="match_parent"
+                        android:layout_height="150dp"
+                        app:srcCompat="@drawable/img_1" />
+
+                    <TextView
+                        android:id="@+id/txtStory2"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="#7AD70B"
+                        android:gravity="center"
+                        android:text="The Golden Touch"
+                        android:textColor="#0F0E0E"
+                        android:textSize="25sp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#F44336"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="12dp"
+                app:cardUseCompatPadding="true"
+                app:contentPadding="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#77D00E"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/btnStory3"
+                        android:layout_width="match_parent"
+                        android:layout_height="150dp"
+                        app:srcCompat="@drawable/img_3" />
+
+                    <TextView
+                        android:id="@+id/txtStory3"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="#7AD70B"
+                        android:gravity="center"
+                        android:text="The Proud Rose"
+                        android:textColor="#0F0E0E"
+                        android:textSize="25sp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#8FE62B"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="12dp"
+                app:cardUseCompatPadding="true"
+                app:contentPadding="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#77D00E"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/btnStory4"
+                        android:layout_width="match_parent"
+                        android:layout_height="150dp"
+                        app:srcCompat="@drawable/img_4" />
+
+                    <TextView
+                        android:id="@+id/txtStory4"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="#7AD70B"
+                        android:gravity="center"
+                        android:text="The Milkmaid and Her Pail"
+                        android:textColor="#0F0E0E"
+                        android:textSize="25sp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+            <androidx.cardview.widget.CardView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:background="#8FE62B"
+                app:cardCornerRadius="12dp"
+                app:cardElevation="12dp"
+                app:cardUseCompatPadding="true"
+                app:contentPadding="12dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="#77D00E"
+                    android:orientation="vertical">
+
+                    <ImageView
+                        android:id="@+id/btnStory5"
+                        android:layout_width="match_parent"
+                        android:layout_height="150dp"
+                        app:srcCompat="@drawable/img_5" />
+
+                    <TextView
+                        android:id="@+id/txtStory5"
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:background="#7AD70B"
+                        android:gravity="center"
+                        android:text="A Wise Old Owl"
+                        android:textColor="#0F0E0E"
+                        android:textSize="25sp" />
+                </LinearLayout>
+            </androidx.cardview.widget.CardView>
+
+
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
